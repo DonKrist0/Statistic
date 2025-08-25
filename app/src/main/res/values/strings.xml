@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">My Statistic</string>
+    <string name="tab_books">Книги</string>
+    <string name="tab_games">Игры</string>
+    <string name="add">Добавить</string>
+    <string name="title">Название</string>
+    <string name="author">Автор</string>
+    <string name="platform">Платформа</string>
+    <string name="status">Статус</string>
+    <string name="notes">Заметки</string>
+    <string name="save">Сохранить</string>
+    <string name="cancel">Отмена</string>
+</resources>
